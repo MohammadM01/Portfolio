@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-os-bg: var(--os-bg);
+    --color-os-panel: var(--os-panel);
+    --color-os-accent: var(--os-accent);
+    --color-os-text: var(--os-text);
+    --color-os-border: var(--os-border);
+
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+:root {
+    /* Kali Linux Theme Colors */
+  --os-bg: #0d1117;
+  --os-panel: rgba(13, 17, 23, 0.85);
+  --os-accent: #2080F0; /* Kali Blue */
+  --os-border: #333;
+  --os-text: #e6e6e6;
+  
+  /* Abstract Kali Wallpaper via CSS */
+  --os-wallpaper: url('/kali2.png');
+}
+
+/* --- Professional Wallpaper --- */
+.bg-wallpaper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    min-height: 100vh;
+    background-color: #0a0a0a;
+    background-image: linear-gradient(135deg, #000000 0%, #111111 50%, #0d1117 100%);
+    /* Fallback/Default */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* --- Kali Panel Look --- */
+.glass-panel {
+    background: var(--os-panel);
+    border: 1px solid var(--os-border);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+}
+
+.top-bar-glass {
+    background: #0a0a0a;
+    /* Almost black */
+    border-bottom: 2px solid var(--os-accent);
+    /* Kali Blue Line */
+    color: white;
+}
+
+/* --- Selection --- */
+::selection {
+    background: var(--os-accent);
+    color: black;
+}
+
+/* Scrollbar - Minimal Console Style */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 0px;
+    /* Square */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--os-accent);
+}
+
+/* Animation Utilities */
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
